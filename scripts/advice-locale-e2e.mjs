@@ -1,0 +1,90 @@
+import { chromium } from 'playwright-core'
+import { withSession } from './session.mjs'
+import assert from 'node:assert/strict'
+import { mkdirSync } from 'node:fs'
+
+const url = 'http://127.0.0.1:5198/ru/app/'
+const browser = await chromium.launch({channel: 'chrome', headless: true})
+const ctx = await browser.newContext({viewport:{width:1440,height:940},reducedMotion:'no-preference'})
+const page = await ctx.newPage()
+page.setDefaultTimeout(7500)
+const errors = []
+const posts = []
+page.on('pageerror', e => errors.push(e.message))
+page.on('request', r => {if(r.method()==='POST' && r.url().endsWith('/advice')) posts.push(r.postDataJSON())})
+const radio = name => page.getByRole('radio',{name,exact:true}).click()
+const current = (brand) => page.locator('.nextgen-gallery .car-photo img.is-current[alt^="'+brand+'"]')
+const switchLanguage = async (target) => {
+  await page.locator('.topbar .locale').click()
+  await page.waitForURL(new RegExp('/'+target+'/app/$'))
+  await page.locator('.answer--advice').waitFor()
+}
+const capture = async name => {
+  await page.waitForTimeout(180)
+  await page.screenshot({path:'.qa/feedback/'+name+'.png'})
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0)
+}
+mkdirSync('.qa/feedback',{recursive:true})
+try {
+  await withSession(ctx,url)
+  await page.goto(url)
+  await current('Chevrolet').waitFor()
+  await page.locator('.nextgen-gallery img').evaluateAll(imgs=>Promise.all(imgs.map(img=>img.decode())))
+  assert.equal(await page.locator('.nextgen-gallery img').count(),3)
+  await capture('car')
+  await current('Ford').waitFor()
+  await page.waitForTimeout(330)
+  const opacity = await current('Ford').evaluate(el=>Number(getComputedStyle(el).opacity))
+  assert(opacity>0 && opacity<1, 'Expected a gradual crossfade')
+  await page.waitForTimeout(700)
+  await page.locator('.nextgen-gallery .car-photo').click()
+  assert.match(await page.locator('.specs[open] h2').innerText(),/Ford Mustang/)
+  await page.keyboard.press('Escape')
+  await page.getByRole('button',{name:'Toyota',exact:true}).click()
+  await current('Toyota').waitFor()
+  await page.getByRole('button',{name:'Запустить слайдшоу'}).waitFor()
+  await radio('На ходу')
+  await radio('Loose')
+  await radio('Выход')
+  await page.locator('.ask__submit:visible').click()
+  await page.getByText('Вперёд (+)',{exact:true}).waitFor()
+  assert.match(posts[0].car_id,/chevrolet/)
+  await switchLanguage('en')
+  const answer=page.locator('.answer--advice')
+  assert.doesNotMatch(await answer.innerText(),/[а-яё]/i)
+  for(const s of ['First check the balance under braking.','Front Brake Bias','Forward (+)','Shift braking toward the front.', 'Front MC and Rear MC determine the step.']) assert((await answer.innerText()).includes(s),s)
+  await answer.scrollIntoViewIfNeeded()
+  await capture('english')
+  await page.locator('#tab-car').click()
+  await page.locator('.garage-views button').last().click()
+  await page.locator('.history__item').first().waitFor()
+  assert.match(await page.locator('.history__item').first().innerText(),/Forward \(\+\)/)
+  await page.locator('#tab-assistant').click()
+  await switchLanguage('ru')
+  await page.getByText('Вперёд (+)',{exact:true}).waitFor()
+  assert.equal(posts.length,1)
+  await page.emulateMedia({reducedMotion:'reduce'})
+  await page.setViewportSize({width:390,height:844})
+  await page.locator('.nextgen-gallery button[title=Toyota]').click()
+  await page.evaluate(()=>window.scrollTo(0,0))
+  await capture('mobile')
+  await radio('Пит-стоп')
+  await radio('Вход')
+  await page.locator('.ask__submit:visible').click()
+  await page.locator('.pit-card').first().waitFor()
+  await switchLanguage('en')
+  await page.locator('.earlier summary').click()
+  assert.doesNotMatch(await page.locator('.chat-log').innerText(),/[а-яё]/i)
+  assert.equal(posts.length,2)
+  await radio('GT3')
+  await page.locator('.car-photo img').waitFor()
+  assert.equal(await page.locator('.nextgen-gallery').count(),0)
+  assert.deepEqual(errors,[])
+  console.log('Slideshow, full image, unchanged car, RU → EN → RU, history, pitstop, reduced motion and class switch passed')
+} catch(e) {
+  console.error(e.message.slice(0,700),errors)
+  await page.screenshot({path:'.qa/feedback/debug.png'})
+  process.exitCode = 1
+} finally {
+  await browser.close()
+}

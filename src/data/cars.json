@@ -1,0 +1,571 @@
+[
+  {
+    "id": "nascar-next-gen-chevrolet-camaro",
+    "category": "nascar",
+    "brand": "Chevrolet",
+    "model": "Camaro ZL1 (Next Gen)",
+    "year": 2022,
+    "engine": {
+      "litres": 5.86,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front",
+    "abs": false,
+    "tc": false,
+    "rain": false,
+    "iracing": {
+      "name": "Next Gen NASCAR Cup Series Chevrolet Camaro ZL1",
+      "url": "https://www.iracing.com/cars/next-gen-nascar-cup-series-chevrolet-camaro/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/next-gen-nascar-cup-series-chevrolet-camaro/",
+      "https://s100.iracing.com/wp-content/uploads/2024/03/NASCAR-NextGen-Cars-Manual-V2.pdf"
+    ]
+  },
+  {
+    "id": "nascar-next-gen-ford-mustang",
+    "category": "nascar",
+    "brand": "Ford",
+    "model": "Mustang (Next Gen)",
+    "year": 2022,
+    "engine": {
+      "litres": 5.86,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front",
+    "abs": false,
+    "tc": false,
+    "rain": false,
+    "iracing": {
+      "name": "Next Gen NASCAR Cup Series Ford Mustang",
+      "url": "https://www.iracing.com/cars/next-gen-nascar-cup-series-ford-mustang/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/next-gen-nascar-cup-series-ford-mustang/",
+      "https://s100.iracing.com/wp-content/uploads/2024/03/NASCAR-NextGen-Cars-Manual-V2.pdf"
+    ]
+  },
+  {
+    "id": "nascar-next-gen-toyota-camry",
+    "category": "nascar",
+    "brand": "Toyota",
+    "model": "Camry (Next Gen)",
+    "year": 2022,
+    "engine": {
+      "litres": 5.86,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front",
+    "abs": false,
+    "tc": false,
+    "rain": false,
+    "iracing": {
+      "name": "Next Gen NASCAR Cup Series Toyota Camry",
+      "url": "https://www.iracing.com/cars/next-gen-nascar-cup-series-toyota-camry/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/next-gen-nascar-cup-series-toyota-camry/",
+      "https://s100.iracing.com/wp-content/uploads/2024/03/NASCAR-NextGen-Cars-Manual-V2.pdf"
+    ]
+  },
+  {
+    "id": "acura-nsx-gt3-evo22",
+    "category": "gt3",
+    "brand": "Acura",
+    "model": "NSX GT3 EVO 22",
+    "year": 2022,
+    "engine": {
+      "litres": 3.5,
+      "layout": "V6",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Acura NSX GT3 EVO 22",
+      "url": "https://www.iracing.com/cars/acura-nsx-gt3-evo22/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/acura-nsx-gt3-evo22/",
+      "https://s100.iracing.com/wp-content/uploads/2024/12/Acura-GT3_Manual_V2.pdf",
+      "https://www.acura.ca/-/media/Images/ExperienceAcura/Motorsports/PDF/NSX-GT3-EVO22-Brochure-2021.pdf",
+      "https://jasmotorsport.com/racing-cars/honda-nsx-gt3-evo-22",
+      "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)"
+    ]
+  },
+  {
+    "id": "aston-martin-vantage-gt3-evo",
+    "category": "gt3",
+    "brand": "Aston Martin",
+    "model": "Vantage GT3 EVO",
+    "year": 2024,
+    "engine": {
+      "litres": 4.0,
+      "layout": "V8",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Aston Martin Vantage GT3 EVO",
+      "url": "https://www.iracing.com/cars/aston-martin-vantage-gt3-evo/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/aston-martin-vantage-gt3-evo/",
+      "https://s100.iracing.com/wp-content/uploads/2026/01/Aston-Martin-GT3-Evo-V1.pdf",
+      "https://media.astonmartin.com/state-of-the-art-aston-martin-vantage-gt3-spearheads-new-era-in-top-flight-gt-racing/",
+      "https://media.astonmartin.com/new-aston-martin-vantage-gt3-building-momentum-as-2024-wec-and-imsa-campaigns-continue/",
+      "https://en.wikipedia.org/wiki/Aston_Martin_Vantage_(2018)"
+    ]
+  },
+  {
+    "id": "audi-r8-lms-evo-ii-gt3",
+    "category": "gt3",
+    "brand": "Audi",
+    "model": "R8 LMS EVO II GT3",
+    "year": 2022,
+    "engine": {
+      "litres": 5.2,
+      "layout": "V10",
+      "aspiration": "na"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Audi R8 LMS EVO II GT3",
+      "url": "https://www.iracing.com/cars/audi-r8-lms-evo-ii-gt3/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/audi-r8-lms-evo-ii-gt3/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/Audi-R8-LMS-EVO-II-GT3_Manual.pdf",
+      "https://www.audi.com/en/press-releases/second-evolution-of-the-audi-r8-lms-gt3-14114",
+      "https://uploads.audi.com/system/production/uploaded_files/19514/file/259808bc1b08337b8b1096c2f4008a6fcde1be67/Technische_Daten_Audi_R8_LMS_GT3_2021_GB.pdf"
+    ]
+  },
+  {
+    "id": "bmw-m4-gt3-evo",
+    "category": "gt3",
+    "brand": "BMW",
+    "model": "M4 GT3 EVO",
+    "year": 2025,
+    "engine": {
+      "litres": 3.0,
+      "layout": "I6",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "BMW M4 GT3 EVO",
+      "url": "https://www.iracing.com/cars/bmw-m4-gt3-evo/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/bmw-m4-gt3-evo/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/BMW-M4-GT3-Manual_V3.pdf",
+      "https://www.press.bmwgroup.com/usa/article/detail/T0334417EN_US/bmw-m-motorsports-presents-the-new-bmw-m4-gt3?language=en_US",
+      "https://en.wikipedia.org/wiki/BMW_M4"
+    ],
+    "notes": "В руководстве iRacing двигатель назван просто «turbocharged inline 6», у S58 два турбонагнетателя."
+  },
+  {
+    "id": "chevrolet-corvette-z06-gt3r",
+    "category": "gt3",
+    "brand": "Chevrolet",
+    "model": "Corvette Z06 GT3.R",
+    "year": 2024,
+    "engine": {
+      "litres": 5.5,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Chevrolet Corvette Z06 GT3.R",
+      "url": "https://www.iracing.com/cars/chevrolet-corvette-z06-gt3r/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/chevrolet-corvette-z06-gt3r/",
+      "https://s100.iracing.com/wp-content/uploads/2024/06/Chevrolet-Corvette-Z06-GT3_manual_V2.pdf",
+      "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/jan/0127-corvette-racing.html",
+      "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/mar/0314-z06.html",
+      "https://en.wikipedia.org/wiki/Chevrolet_Corvette_Z06_GT3.R"
+    ]
+  },
+  {
+    "id": "ferrari-296-gt3",
+    "category": "gt3",
+    "brand": "Ferrari",
+    "model": "296 GT3",
+    "year": 2023,
+    "engine": {
+      "litres": 3.0,
+      "layout": "V6",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Ferrari 296 GT3",
+      "url": "https://www.iracing.com/cars/ferrari-296-gt3/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/ferrari-296-gt3/",
+      "https://s100.iracing.com/wp-content/uploads/2024/06/Ferrari-296-GT3-V4.pdf",
+      "https://www.gt-world-challenge-europe.com/news/2378/ferrari-296-gt3-a-v6-for-a-new-sporting-history",
+      "https://en.wikipedia.org/wiki/Ferrari_296",
+      "https://de.wikipedia.org/wiki/Ferrari_296_GT3"
+    ]
+  },
+  {
+    "id": "ford-mustang-gt3",
+    "category": "gt3",
+    "brand": "Ford",
+    "model": "Mustang GT3",
+    "year": 2024,
+    "engine": {
+      "litres": 5.4,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Ford Mustang GT3",
+      "url": "https://www.iracing.com/cars/ford-mustang-gt3/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/ford-mustang-gt3/",
+      "https://s100.iracing.com/wp-content/uploads/2024/06/Mustang-GT3_Manual_V2.pdf",
+      "https://en.wikipedia.org/wiki/Ford_Mustang_GT3",
+      "https://www.multimatic.com/press/ford-mustang-gt3-unveiled-at-le-mans",
+      "https://www.ford.com/performance/mustang-gt3/"
+    ]
+  },
+  {
+    "id": "lamborghini-huracan-gt3-evo",
+    "category": "gt3",
+    "brand": "Lamborghini",
+    "model": "Huracán GT3 EVO",
+    "year": 2019,
+    "engine": {
+      "litres": 5.2,
+      "layout": "V10",
+      "aspiration": "na"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Lamborghini Huracan GT3 EVO",
+      "url": "https://www.iracing.com/cars/lamborghini-huracan-gt3-evo/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/lamborghini-huracan-gt3-evo/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/UM-Lamborghini-Huracan-GT3-Evo-V3.pdf",
+      "https://www.gt-world-challenge-europe.com/news/2296/lamborghini-squadra-corse-presents-the-new-huracan-gt3-evo2-the-racing-version-of-huracan-sto",
+      "https://de.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_GT3",
+      "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n"
+    ]
+  },
+  {
+    "id": "mclaren-720s-gt3-evo",
+    "category": "gt3",
+    "brand": "McLaren",
+    "model": "720S GT3 EVO",
+    "year": 2023,
+    "engine": {
+      "litres": 4.0,
+      "layout": "V8",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "McLaren 720S GT3 EVO",
+      "url": "https://www.iracing.com/cars/mclaren-720s-gt3-evo/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/mclaren-720s-gt3-evo/",
+      "https://s100.iracing.com/wp-content/uploads/2024/09/Mclaren-720S-GT3_V2.pdf",
+      "https://www.gt-world-challenge-europe.com/news/2474/mclaren-confirms-new-720s-gt3-evo-for-2023-debut",
+      "https://en.wikipedia.org/wiki/McLaren_720S"
+    ]
+  },
+  {
+    "id": "mercedes-amg-gt3-2020",
+    "category": "gt3",
+    "brand": "Mercedes-AMG",
+    "model": "GT3 2020",
+    "year": 2020,
+    "engine": {
+      "litres": 6.2,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Mercedes-AMG GT3 2020",
+      "url": "https://www.iracing.com/cars/mercedes-amg-gt3-2020/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/mercedes-amg-gt3-2020/",
+      "https://s100.iracing.com/wp-content/uploads/2026/09/Mercedes-AMG-GT3-2020-Manual_V10.pdf",
+      "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "https://de.wikipedia.org/wiki/Mercedes-AMG_GT3",
+      "https://mercedes-benz-media.co.uk/assets/applications/original/46467-20240817-pi-mercedes-amg-gt3-130y-en.pdf"
+    ]
+  },
+  {
+    "id": "porsche-911-gt3-r-992",
+    "category": "gt3",
+    "brand": "Porsche",
+    "model": "911 GT3 R (992)",
+    "year": 2023,
+    "engine": {
+      "litres": 4.2,
+      "layout": "flat-6",
+      "aspiration": "na"
+    },
+    "enginePosition": "rear",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Porsche 911 GT3 R (992)",
+      "url": "https://www.iracing.com/cars/porsche-911-gt3-r-992/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/porsche-911-gt3-r-992/",
+      "https://s100.iracing.com/wp-content/uploads/2024/09/Porsche-911-GT3-R-992_V2.pdf",
+      "https://newsroom.porsche.com/en/2022/motorsports/porsche-911-gt3-r-generation-992-customer-racing-car-premiere-29201.html",
+      "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+    ]
+  },
+  {
+    "id": "aston-martin-vantage-gt4",
+    "category": "gt4",
+    "brand": "Aston Martin",
+    "model": "Vantage GT4",
+    "year": 2018,
+    "engine": {
+      "litres": 4.0,
+      "layout": "V8",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Aston Martin Vantage GT4",
+      "url": "https://www.iracing.com/cars/aston-martin-vantage-gt4/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/aston-martin-vantage-gt4/",
+      "https://s100.iracing.com/wp-content/uploads/2025/03/Aston-Vantage-GT4-Manual_V4.pdf",
+      "https://en.wikipedia.org/wiki/Aston_Martin_Vantage_(2018)",
+      "https://media.astonmartin.com/new-aston-martin-vantage-gt4-completes-top-flight-line-up-of-production-based-gt-racers/"
+    ]
+  },
+  {
+    "id": "bmw-m4-g82-gt4-evo",
+    "category": "gt4",
+    "brand": "BMW",
+    "model": "M4 G82 GT4 EVO",
+    "year": null,
+    "engine": {
+      "litres": 3.0,
+      "layout": "I6",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "BMW M4 G82 GT4 Evo",
+      "url": "https://www.iracing.com/cars/bmw-m4-g82-gt4-evo/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/bmw-m4-g82-gt4-evo/",
+      "https://s100.iracing.com/wp-content/uploads/2024/12/BMW-M4-G82-GT4-Manual-V2.pdf",
+      "https://www.press.bmwgroup.com/global/article/detail/T0400374EN/presentation-of-the-new-bmw-m4-gt4-with-bmw-m-motorsport-design-heralds-sales-phase?language=en",
+      "https://en.wikipedia.org/wiki/BMW_M4"
+    ],
+    "notes": "Год версии EVO не подтверждён: в руководстве iRacing его нет."
+  },
+  {
+    "id": "ford-mustang-gt4",
+    "category": "gt4",
+    "brand": "Ford",
+    "model": "Mustang GT4",
+    "year": 2024,
+    "engine": {
+      "litres": 5.0,
+      "layout": "V8",
+      "aspiration": "na"
+    },
+    "enginePosition": "front-mid",
+    "abs": null,
+    "tc": null,
+    "rain": true,
+    "iracing": {
+      "name": "Ford Mustang GT4",
+      "url": "https://www.iracing.com/cars/ford-mustang-gt4/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/ford-mustang-gt4/"
+    ],
+    "notes": "Версия 2024 года (кузов S650), 5.0 Coyote V8 — по странице машины на iracing.com. Руководства iRacing по машине нет, поэтому ABS и TC не подтверждены."
+  },
+  {
+    "id": "mclaren-570s-gt4",
+    "category": "gt4",
+    "brand": "McLaren",
+    "model": "570S GT4",
+    "year": 2017,
+    "engine": {
+      "litres": 3.8,
+      "layout": "V8",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "McLaren 570S GT4",
+      "url": "https://www.iracing.com/cars/mclaren-570s-gt4/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/mclaren-570s-gt4/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/McLaren-570S-GT4-Manual-V2.pdf"
+    ]
+  },
+  {
+    "id": "mercedes-amg-gt4",
+    "category": "gt4",
+    "brand": "Mercedes-AMG",
+    "model": "GT4",
+    "year": 2018,
+    "engine": {
+      "litres": 4.0,
+      "layout": "V8",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "front-mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Mercedes-AMG GT4",
+      "url": "https://www.iracing.com/cars/mercedes-amg-gt4/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/mercedes-amg-gt4/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/Mercedes-AMG-GT4-Manual-V2.pdf",
+      "https://media.mbusa.com/releases/release-f64df5efcf40bb28fb4d418ddc150120-customer-racing-premiere-at-spa-francorchamps",
+      "https://media.mbusa.com/releases/release-a032a098f6a8a0623ddb31dd520311dc-customer-racing-test-races-mercedes-amg-gt4"
+    ]
+  },
+  {
+    "id": "porsche-718-cayman-gt4-clubsport",
+    "category": "gt4",
+    "brand": "Porsche",
+    "model": "718 Cayman GT4 Clubsport",
+    "year": 2019,
+    "engine": {
+      "litres": 3.8,
+      "layout": "flat-6",
+      "aspiration": "na"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Porsche 718 Cayman GT4 Clubsport",
+      "url": "https://www.iracing.com/cars/porsche-718-cayman/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/porsche-718-cayman/",
+      "https://s100.iracing.com/wp-content/uploads/2024/07/Porsche-718-Cayman-GT4-Manual-V5.pdf"
+    ]
+  },
+  {
+    "id": "porsche-911-cup-992-2",
+    "category": "cup",
+    "brand": "Porsche",
+    "model": "911 Cup (992.2)",
+    "year": 2025,
+    "engine": {
+      "litres": 4.0,
+      "layout": "flat-6",
+      "aspiration": "na"
+    },
+    "enginePosition": "rear",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Porsche 911 Cup (992.2)",
+      "url": "https://www.iracing.com/cars/porsche-911-cup-992-2/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/porsche-911-cup-992-2/",
+      "https://s100.iracing.com/wp-content/uploads/2026/01/Porsche-Cup-992.2-V1.pdf",
+      "https://newsroom.porsche.com/en/2020/motorsports/porsche-911-gt3-cup-new-model-season-2021-premiere-23150.html"
+    ]
+  },
+  {
+    "id": "ferrari-296-challenge",
+    "category": "cup",
+    "brand": "Ferrari",
+    "model": "296 Challenge",
+    "year": 2024,
+    "engine": {
+      "litres": 3.0,
+      "layout": "V6",
+      "aspiration": "twin-turbo"
+    },
+    "enginePosition": "mid",
+    "abs": true,
+    "tc": true,
+    "rain": true,
+    "iracing": {
+      "name": "Ferrari 296 Challenge",
+      "url": "https://www.iracing.com/cars/ferrari-296-challenge/"
+    },
+    "sources": [
+      "https://www.iracing.com/cars/ferrari-296-challenge/",
+      "https://s100.iracing.com/wp-content/uploads/2025/06/Ferrari-296-Challenge.pdf",
+      "https://web.archive.org/web/2024id_/https://cdn.ferrari.com/cms/network/media/pdf/Ferrari%20296%20Challenge_gbr.pdf",
+      "https://en.wikipedia.org/wiki/Ferrari_296"
+    ],
+    "notes": "В руководстве iRacing в характеристиках по ошибке указан атмосферный V8 — у машины битурбо V6 3.0, как у дорожной 296."
+  }
+]

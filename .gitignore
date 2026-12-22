@@ -3,4 +3,13 @@ dist
 .DS_Store
 *.log
 .qa
-.claude/
+.env
+*.db
+.ssr
+
+# Бэкенд
+backend/data/
+backend/.venv/
+backend/eval/last-report.json
+__pycache__/
+.pytest_cache/

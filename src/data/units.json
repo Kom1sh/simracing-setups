@@ -1,0 +1,15 @@
+{
+  "psi": {"metric": ["kPa", 6.894757293, 1]},
+  "ft-lbs": {"metric": ["Nm", 1.3558179483, 0]},
+  "in/32": {"metric": ["mm", 0.79375, 3], "imperial": ["in", 1, 0]},
+  "in": {"metric": ["mm", 25.4, 3]},
+  "lbs/in": {"metric": ["N/mm", 0.175126835, 2]},
+  "L": {"imperial": ["US gal", 0.26417205236, 2]},
+  "mm": {"imperial": ["in", 0.03937007874, 3]},
+  "N/mm": {"imperial": ["lbs/in", 5.71014716, 1]},
+  "Nm": {"imperial": ["ft-lbs", 0.737562149, 1]},
+  "°C": {"imperial": ["°F", 1.8, 1, 32]},
+  "km": {"imperial": ["mi", 0.621371192, 3]},
+  "m": {"imperial": ["ft", 3.280839895, 0]},
+  "kg": {"imperial": ["lb", 2.20462262, 1]}
+}
